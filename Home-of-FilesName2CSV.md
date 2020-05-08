@@ -15,6 +15,4 @@ Both kind of naming will return 5 values, with the only difference that the firs
 
 "20190716-20190918_presidi_180E00cent","20190716","20190918","presidi","180.00"
 
-Please note I added spaces to match clearly the value/column order, but the software is not adding any space.
-
-The core for parsing logic which is using a RegularExpression is inside a single function named ParseFileName, in order to be easily changed to serve other purposes even if you are not very expert with C#
+The core for parsing logic which is using a RegularExpression and it is inside a single function named ParseFileName, in order to be easily changed to serve other purposes even if you are not very expert with C#
